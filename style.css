@@ -1,0 +1,167 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: inter;
+}
+.nav_bar{
+    background-color: #BCAAAA4F;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 46px;
+}
+a{
+    text-decoration: none;
+    color: black ;
+}
+ul{
+    display: flex;
+    gap: 80px;
+    font-size: 24px;
+    color: #BCAAAA4F;
+}
+.nav-center{
+    display: flex;
+    justify-content: center;
+}
+a:hover{
+    color: #EF400F;
+}
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 51px;
+}
+.nav-right>button{
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: Inter;
+    background-color: white;
+    border: 3px solid #EF400F;
+    color: #EF400F;
+    height: 63px;
+    opacity: 1;
+    top: 48px;
+    left: 1007px;
+    border-width: 3px;
+    border-radius: 20px;
+    width: 219px;
+}
+.nav-bar-2part{
+    display: flex;
+    align-items: center;
+    justify-content: space-between  ;
+    margin-top: 60px;
+}
+.nav-bar-left{
+    display: flex;
+    color: #0D0C5C;
+    margin-left: 106px;
+}
+.nav-bar-left>img{
+    margin-right: 20px;
+}
+.nav-bar-right{
+    display: flex;
+    margin-right: 106px;
+}
+.nav-bar-right>img{
+    margin-right: 20px;
+}
+.nav-bar-center>input{
+    height: 63PX;
+    opacity: 1;
+    top: 216px;
+    left: 444px;
+    border-radius: 20px;
+    width: 386PX;
+    font-size: 20PX;
+    background-color: black;
+    color: #FFFFFFB8;
+}
+.nav-bar-center>button{
+    height: 63px;
+    opacity: 1;
+    top: 216px;
+    left: 852px;
+    border-radius: 20px;
+    width: 116px;
+    background-color: #0D0D5B;
+    color: white;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 34px;
+  margin-top: 117px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px;
+  width: 180px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s;
+  height: 290px;
+  opacity: 1;
+  top: 396px;
+  left: 412px;
+  border-radius: 30px;
+  width: 290px;
+
+}
+
+.product-img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+}
+
+.price {
+  font-weight: bold;
+  color: #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px 0;
+}
+
+.coin-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
+
+.stock {
+  color: gray;
+  font-size: 14px;
+}
+.card>.stock{
+    margin-top: 30px;
+}
+.footer{
+    display: flex;
+    background-color: #BCAAAA4F;
+    padding: 23px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 39px;
+}
